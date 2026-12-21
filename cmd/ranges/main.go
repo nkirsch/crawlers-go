@@ -62,6 +62,7 @@ var hostingASNs = []struct {
 		"AS203774", "AS203928", "AS205544", "AS393886", "AS394380", "AS395954", "AS396190", "AS396362",
 	}},
 	{"M247", []string{"AS9009"}},
+	{"Datacamp", []string{"AS60068", "AS212238"}},
 	{"netcup", []string{"AS197540"}},
 	{"Latitude.sh", []string{"AS396356"}},
 	{"Senko Digital", []string{"AS213520"}},
