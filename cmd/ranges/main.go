@@ -55,6 +55,7 @@ var hostingASNs = []struct {
 	{"Alibaba Cloud", []string{"AS45102", "AS37963"}},
 	{"HostRoyale", []string{"AS207990", "AS203020", "AS204287", "AS133499"}},
 	{"LogicWeb", []string{"AS64286"}},
+	{"F.N.S. Holdings", []string{"AS206092"}}, // VPN exits on LogicWeb space
 	{"FiberPower", []string{"AS214483"}},
 	{"Leaseweb", []string{ // every Leaseweb network RIPEstat names
 		"AS7203", "AS15003", "AS16265", "AS19148", "AS25847", "AS27411", "AS28753", "AS30633",
