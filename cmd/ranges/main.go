@@ -69,6 +69,7 @@ var hostingASNs = []struct {
 	{"Senko Digital", []string{"AS213520"}},
 	{"China Telecom IDC", []string{"AS23724"}},
 	{"China Mobile IDC", []string{"AS132510"}},
+	{"CustodianDC", []string{"AS50300"}},
 }
 
 // torExits is the Tor Project's list of exit relays' addresses.
